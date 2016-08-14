@@ -20,3 +20,6 @@ v0.4
 
 v0.5
 * [X] 支持PostgreSQL
+
+V0.6
+* [ ] 支持generatedKey特性，从而insert记录的时候可以返回自动生成的主键
