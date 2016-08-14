@@ -12,11 +12,11 @@ v0.2
 * [X] Console output generate result.
 
 v0.3
-* [X] Customize table column to generate
-* [X] Add some popular plugins and configurable. 
+* [X] 定制生成的列
+* [X] 添加常用的插件，例如自动生成offset/limit，列注释等
 
 v0.4
-* [ ] Multi table generate at the same time
+* [X] 支持Oracle
 
 v0.5
-* [ ] Add UI documentation to each field meaning
+* [X] 支持PostgreSQL
